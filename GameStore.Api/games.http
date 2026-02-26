@@ -1,0 +1,37 @@
+GET http://localhost:5205/games
+
+###
+
+GET http://localhost:5205/games/1
+
+###
+
+POST http://localhost:5205/games
+Content-Type: application/json
+
+{
+    "name": "Dead by Daylight",
+    "genreId": 5,
+    "price": 59.99,
+    "releaseDate": "2023-10-20"
+}
+
+###
+
+PUT http://localhost:5205/games/2
+Content-Type: application/json
+
+{
+    "name": "Dead by Daylight",
+    "genreId": 3,
+    "price": 14.99,
+    "releaseDate": "2016-06-14"
+}
+
+###
+
+DELETE http://localhost:5205/games/2
+
+###
+
+GET http://localhost:5205/genres

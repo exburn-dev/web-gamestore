@@ -1,0 +1,43 @@
+# ---ASP.NET---
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# ---VSCode, Rider, VS---
+.vs/
+.vscode/
+.idea/
+
+
+# ---REACT---
+# Logs
+GameStore.React/logs
+GameStore.React/*.log
+GameStore.React/npm-debug.log*
+GameStore.React/yarn-debug.log*
+GameStore.React/yarn-error.log*
+GameStore.React/pnpm-debug.log*
+GameStore.React/lerna-debug.log*
+GameStore.React/.react-router
+
+GameStore.React/node_modules
+GameStore.React/dist
+GameStore.React/dist-ssr
+GameStore.React/*.local
+
+GameStore.React/build/
+
+# Editor directories and files
+GameStore.React/.DS_Store
+GameStore.React/*.suo
+GameStore.React/*.ntvs*
+GameStore.React/*.njsproj
+GameStore.React/*.sln
+GameStore.React/*.sw?
